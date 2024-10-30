@@ -1,4 +1,4 @@
-# Project Name
+# Nov1-Assignment-3
 
 ## Table of Contents
 - [Installation](#installation)
@@ -83,7 +83,7 @@ Go to the original repository and create a pull request from your forked branch.
 Refer to the Contributing Guide for detailed instructions on the process.
 
 Credits
-Your Name - Project Creator and Maintainer
+Migoooooooooo - Project Creator and Maintainer
 Additional Contributors:
 List contributors and roles, or link to their profiles if applicable.
 License
