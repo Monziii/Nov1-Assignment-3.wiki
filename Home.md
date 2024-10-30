@@ -42,7 +42,8 @@ or for Python:
 bash
 Copy code
 python main.py
-Usage
+
+#Usage
 To use this project, follow these instructions:
 
 Basic Commands:
@@ -59,7 +60,8 @@ Copy code
 npm run example
 Additional Features:
 Additional usage information or examples can go here.
-Contributing
+
+#Contributing
 We welcome contributions from the community! Please follow these guidelines:
 
 Fork the repository
@@ -82,9 +84,10 @@ Open a pull request
 Go to the original repository and create a pull request from your forked branch.
 Refer to the Contributing Guide for detailed instructions on the process.
 
-Credits
+#Credits
 Migoooooooooo - Project Creator and Maintainer
 Additional Contributors:
 List contributors and roles, or link to their profiles if applicable.
-License
+
+#License
 This project is licensed under the MIT License. See the LICENSE file for more details.
