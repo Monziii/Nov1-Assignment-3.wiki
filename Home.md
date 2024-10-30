@@ -15,12 +15,12 @@ To install the project locally, follow these steps:
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/your-repo-name.git
+   git clone https://github.com/Migoooooooooo/Nov1-Assignment-3.git
 Navigate to the project directory:
 
 bash
 Copy code
-cd your-repo-name
+cd Nov1-Assignment-3
 Install dependencies:
 
 For Node.js projects:
@@ -69,7 +69,7 @@ Create a new branch:
 Name your branch based on the feature or fix you’re working on:
 bash
 Copy code
-git checkout -b feature/YourFeatureName
+git checkout -b feature/Nov1-Assignment-3
 Make changes and commit:
 Write clear and descriptive commit messages:
 bash
@@ -79,7 +79,7 @@ Push to your branch:
 Push your changes to GitHub:
 bash
 Copy code
-git push origin feature/YourFeatureName
+git push origin feature/Nov1-Assignment-3
 Open a pull request
 Go to the original repository and create a pull request from your forked branch.
 Refer to the Contributing Guide for detailed instructions on the process.
