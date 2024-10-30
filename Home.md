@@ -85,7 +85,7 @@ Go to the original repository and create a pull request from your forked branch.
 Refer to the Contributing Guide for detailed instructions on the process.
 
 # Credits
-Migoooooooooo - Project Creator and Maintainer
+[Migoooooooooo](#Migoooooooooo) - Project Creator and Maintainer
 Additional Contributors:
 List contributors and roles, or link to their profiles if applicable.
 
