@@ -10,8 +10,6 @@ Welcome to the **[Nov1-Assignment-3]** documentation!
 
 This documentation includes detailed instructions on how to install, use, and contribute to the project.
 
-### How to Use This Guide
-
 ## Table of Contents
 - [Installation](#installation)
 - [Usage](#usage)
